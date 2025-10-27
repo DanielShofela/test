@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Library Manager",
+  "description": "A comprehensive library management system built with React and Tailwind CSS. It features separate dashboards for admins and users, book management with AI-powered descriptions via Gemini, user management, and loan tracking.",
+  "requestFramePermissions": []
+}
